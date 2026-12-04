@@ -61,4 +61,15 @@ Hụt: 1 ... 2 ... 3 ...
 Đề xuất kỳ sau: | Việc | Tác động | Công sức |
 Chưa có số liệu: [chỉ số nào, vì sao]
 ```
+
+## Lỗi hay gặp
+- So với kỳ trước mà kỳ trước có sự kiện lớn: kết luận sai hướng, phải ghi rõ khác biệt giữa hai kỳ.
+- Kể thắng mà giấu hụt: người đọc không biết phải sửa gì.
+- Đề xuất không ghi tác động và công sức: không xếp được việc nào làm trước.
+
+## Kiểm trước khi giao
+- [ ] Mỗi chỉ số có nguồn, ngày lấy, so với mục tiêu và kỳ trước.
+- [ ] Chỉ số thiếu số liệu ghi ở dòng "Chưa có số liệu", không bỏ trống trong bảng.
+- [ ] Tóm tắt có cả một điểm thắng và một điểm lo.
+
 Kết thúc bằng câu hỏi: **kỳ sau ưu tiên việc nào?**

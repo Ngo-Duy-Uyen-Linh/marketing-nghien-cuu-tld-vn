@@ -68,4 +68,9 @@ BẢN TIN XU HƯỚNG: [chủ đề] · [từ ngày] đến [ngày]
 - Ý đề xuất học khung, không chép.
 - Ý chạm mức cao thì ghi rõ.
 
+## Lỗi hay gặp
+- Gọi bài nhiều xem là vượt trội mà không so với trung vị của chính kênh: kênh lớn luôn nhiều xem.
+- Đếm nhiều bài đăng lại một nội dung thành nhiều bằng chứng.
+- Đề xuất bám xu hướng chạm quy tắc của tổ chức: ba cổng ở bước 4 chặn trước.
+
 Kết thúc bằng câu hỏi: **chọn ý nào để lên kịch bản?** Ý được chọn chuyển sang `mo-xe-bai-mau` hoặc `viet-kich-ban-video-ngan`.

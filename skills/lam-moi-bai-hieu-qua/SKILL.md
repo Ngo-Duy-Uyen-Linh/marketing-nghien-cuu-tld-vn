@@ -61,4 +61,15 @@ Bài tốt mà ít người thấy: ...
 Bản làm mới: [bài] · đổi: [...] · đã cập nhật: [số liệu, giá, ngày] · câu mở đầu mới: ...
 Loại khỏi danh sách: [bài] vì [phụ thuộc thời điểm / kém hai lần liền]
 ```
+
+## Lỗi hay gặp
+- Đăng lại y nguyên: nền tảng và người xem đều nhận ra, mỗi lần phải đổi một yếu tố.
+- Quên cập nhật giá, ngày, số liệu cũ: bài làm mới thành sai sự thật.
+- Làm mới bài phụ thuộc thời điểm (tin thời sự, lễ đã qua): loại khỏi danh sách.
+
+## Kiểm trước khi giao
+- [ ] Mỗi bản làm mới ghi yếu tố đã đổi và câu mở đầu mới.
+- [ ] Giá, ngày, số liệu đã đối chiếu tài liệu hiện tại.
+- [ ] Bài kém hai lần liền đã loại.
+
 Kết thúc bằng câu hỏi: **duyệt danh sách và bản làm mới này không?**

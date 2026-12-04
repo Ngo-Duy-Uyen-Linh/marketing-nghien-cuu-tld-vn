@@ -52,4 +52,15 @@ z = [số] · [đủ tin / gợi ý / chưa phân thắng thua / chưa đủ ng�
 Điều rút ra: ...
 Đề xuất Ví dụ sửa: [có/chưa, vì sao]
 ```
+
+## Lỗi hay gặp
+- Đổi hai thứ một lúc: thắng rồi cũng không biết nhờ thứ nào.
+- Dừng sớm khi một bản tạm dẫn: chưa đủ người thì chưa kết luận.
+- Chia không ngẫu nhiên (giờ khác, nhóm khác) mà vẫn kết luận chắc.
+
+## Kiểm trước khi giao
+- [ ] Mỗi lượt thử chỉ đổi một thứ, có chỉ số chính và hạn.
+- [ ] Có số người, số chuyển đổi từng bản và mức kết luận.
+- [ ] Cách chia ghi rõ ngẫu nhiên hay không.
+
 Kết thúc bằng câu hỏi: **dùng phiên bản nào cho bài tiếp theo?**

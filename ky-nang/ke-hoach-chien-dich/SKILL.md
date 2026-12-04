@@ -65,4 +65,15 @@ Ngân sách: ...
 Rủi ro và cách giảm: ...
 Cần người duyệt: ...
 ```
+
+## Lỗi hay gặp
+- Mục tiêu không đo được ("tăng nhận biết"): cuối đợt không biết đạt hay chưa.
+- Lịch tính xuôi từ hôm nay thay vì tính ngược từ mốc chính: việc cần làm trước bị dồn sát ngày.
+- Không ghi điều đợt này không làm: việc phát sinh kéo lệch trọng tâm.
+
+## Kiểm trước khi giao
+- [ ] Mục tiêu có số, có hạn; mỗi chỉ số có cách đo.
+- [ ] Mỗi nội dung có người làm, hạn, mức rủi ro.
+- [ ] Rủi ro có cách giảm; việc cần người duyệt ghi rõ.
+
 Kết thúc bằng câu hỏi: **duyệt kế hoạch này hay sửa phần nào?**

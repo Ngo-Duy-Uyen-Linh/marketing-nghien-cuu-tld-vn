@@ -71,4 +71,12 @@ Dùng lại được cho: [chủ đề, khóa học, sản phẩm của tổ ch�
 Không dùng được vì: [nếu có]
 ```
 
+## Lỗi hay gặp
+- Chép lời, hình của bài mẫu vào thẻ: thẻ chỉ ghi vai trò từng đoạn.
+- Mổ xẻ bài chỉ nhiều xem nhờ người nổi tiếng: yếu tố quyết định không lặp lại được.
+
+## Kiểm trước khi giao
+- [ ] Thẻ có nguồn, ngày, bội số so với kênh.
+- [ ] Ghi yếu tố quyết định và có lặp lại được không.
+
 Thẻ lưu vào thư viện cấu trúc của tổ chức **sau khi người duyệt đồng ý**. Kết thúc bằng câu hỏi: **lưu thẻ này và dùng nó để lên kịch bản không?**

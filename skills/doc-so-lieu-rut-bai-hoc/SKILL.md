@@ -57,4 +57,15 @@ Tụt đều: [số] điểm mỗi 10 giây ở đoạn [giây] đến [giây]
 Bình luận: [chủ đề nổi lên]
 Bài học đề xuất: ... · bằng chứng: ... · đưa vào Ví dụ sửa: [có/chưa, vì sao]
 ```
+
+## Lỗi hay gặp
+- Rút quy luật từ một bài: một bài may mắn chưa phải bài học, cần ít nhất 3 bài hoặc 2 lượt thử.
+- Đổ hết lỗi cho câu đang nói ở chỗ tụt: còn có thể do hình, nhạc, độ dài; ghi là "có thể vì".
+- So với kênh khác thay vì chính kênh: mỗi kênh một mức nền khác.
+
+## Kiểm trước khi giao
+- [ ] Có bội số so với trung vị của chính kênh và số bài dùng để tính.
+- [ ] Mỗi nguyên nhân tách rõ điều thấy với điều đoán.
+- [ ] Bài học đề xuất ghi bằng chứng và lý do có hay chưa đưa vào Ví dụ sửa.
+
 Kết thúc bằng câu hỏi: **nạp bài học nào vào Ví dụ sửa?**

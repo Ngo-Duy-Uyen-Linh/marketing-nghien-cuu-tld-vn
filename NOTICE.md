@@ -36,6 +36,15 @@ Học thêm ở bản 0.6.0 (22/11/2026; tìm qua trang tra cứu skills.sh, ké
 
 Loại bài **Chăm sóc** (mẹo đạt kết quả cao, gỡ nút thắt và khiếu nại hay gặp cho khách đã mua) do Thế Là Được đặt thêm ở bản 0.6.0; bản 0.6.2 thêm mục Bản đồ kỹ năng ở vai-tro.md (dựng từ đồ thị quan hệ giữa các kỹ năng bằng Graphify) để nhân sự AI chọn đúng kỹ năng; bản 0.6.1 đặt tỷ lệ mặc định thu hút / nuôi dưỡng / mời / chăm sóc là 40/25/15/20 theo quyết định của tổ chức.
 
+Học thêm ở bản 0.7.0 (04/12/2026; chỉ đọc README, tài liệu và SKILL.md trên GitHub, không kéo kho về, không chạy gì, không chép):
+| Kho tham khảo | Giấy phép | Học điều gì | Dùng ở kỹ năng |
+|---|---|---|---|
+| github.com/NousResearch/hermes-agent: `grounded-citations` (Hermes Agent, Teknium) | MIT | Sổ nguồn đánh số cố định theo thứ tự dùng, ghi nguồn lúc đọc, câu trích phải có thật trong trang, điều chưa kiểm ghi rõ, kiểm số nguồn khớp danh sách | `dan-nguon-co-can-cu` |
+| như trên: `competitor-news-monitor` (Ben Barclay) | MIT | Bản theo dõi cố định, thứ bậc nguồn, gộp tin theo sự việc, chấm mức đáng kể, không có tin thì im, nguồn lỗi không phải là không có tin, chỉ dời mốc khi xem được | `theo-doi-tin-doi-thu` |
+| như trên: `creative-ideation` (SHL0MS) | MIT | Chọn một phương pháp sáng tạo có tên theo giai đoạn (nghĩ mới, mở rộng, chọn, gỡ bí, lật ngược, chuốt, gom ý), bỏ ba ý đầu, cụ thể hơn chung chung, lạ cũng phải làm được, ghi tên phương pháp và người đặt ra | `nghi-y-tuong-theo-phuong-phap` |
+| như trên: `social-media-content-calendar` (Ben Barclay) | MIT | Kiểm kê nội dung sẵn có trước khi lên lịch, rà biên tập và rủi ro trước khi chốt lịch | `lap-ke-hoach-noi-dung` |
+| như trên: chuẩn viết kỹ năng và cơ chế tự cải tiến kỹ năng (`skills/AGENTS.md`, tài liệu Skills, Curator) | MIT | Mỗi kỹ năng có mục lỗi hay gặp và mục kiểm trước khi giao; bài học ghi thành quy tắc kèm lý do, gắn đúng bước, không ghi nhật ký | mọi kỹ năng; `quy-tac-chung.md` mục 11 |
+
 Phép so hai tỷ lệ ở `thu-nhieu-phien-ban` là phương pháp thống kê phổ biến, dùng cùng ngưỡng với chiến dịch chăm sóc khách hàng của hệ thống Thế Là Được.
 
 ## Khác với các kho tham khảo

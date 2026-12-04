@@ -21,6 +21,9 @@ description: Lập kế hoạch nội dung theo tuần hoặc tháng cho các k�
 - Bản tin xu hướng gần nhất (`nghien-cuu-xu-huong`), chủ đề nỗi đau từ bình luận, bài học gần nhất (`doc-so-lieu-rut-bai-hoc`).
 - Lịch khóa học, sự kiện, ưu đãi đang có.
 
+## Bước 0 - Kiểm kê thứ đã có
+Liệt kê trước: bài cũ hiệu quả còn dùng được, video dài chưa cắt, câu trích dẫn đã duyệt, ảnh và video còn quyền dùng, câu khách hay hỏi. Ô lịch lấy từ đây trước; ô còn trống mới nghĩ bài mới.
+
 ## Bước 1 - Chia bốn loại nội dung
 | Loại | Để làm gì | Tỷ lệ mặc định |
 |---|---|---|
@@ -46,8 +49,8 @@ Bài làm lại từ bài cũ hiệu quả: theo `lam-moi-bai-hieu-qua` (đổi 
 - Cùng một ý trên nhiều kênh thì viết bản riêng từng kênh (`viet-bai-dang-mang-xa-hoi`).
 - Đặt sẵn lượt thử phiên bản nếu có giả thuyết cần kiểm (`thu-nhieu-phien-ban`).
 
-## Bước 4 - Ghi mức rủi ro và người duyệt
-Mỗi bài ghi mức rủi ro dự kiến. Đếm số bài mức vừa và mức cao để người duyệt biết khối lượng duyệt trong tuần; quá nhiều thì đề xuất giãn ra.
+## Bước 4 - Ghi mức rủi ro, rà cả lịch
+Mỗi bài ghi mức rủi ro dự kiến. Đếm số bài mức vừa và mức cao để người duyệt biết khối lượng duyệt trong tuần; quá nhiều thì đề xuất giãn ra. Rà cả lịch một lượt trước khi chốt: trùng ý, trùng câu mở đầu, sai ngày giờ, ưu đãi hết hạn, ngày lễ lớn hay sự kiện buồn.
 
 ## Đầu ra
 ```
@@ -60,4 +63,13 @@ Tỷ lệ: thu hút [số] · nuôi dưỡng [số] · mời [số] · chăm só
 Lượt thử phiên bản trong kỳ: ...
 Cần xác nhận: ...
 ```
+
+## Lỗi hay gặp
+- Nghĩ toàn bài mới trong khi kho còn bài tốt chưa dùng: tốn công, bỏ phí bài đã chứng minh.
+- Bài không gắn nỗi đau và hành động: đăng đủ số mà không dẫn khách đi đâu.
+
+## Kiểm trước khi giao
+- [ ] Tỷ lệ bốn loại đúng tham số hoặc mặc định.
+- [ ] Mỗi bài có nỗi đau, nguồn ý, hành động, mức rủi ro.
+
 Kết thúc bằng câu hỏi: **duyệt kế hoạch này hay đổi bài nào?**

@@ -63,4 +63,15 @@ Khoảng trống có thể chiếm: 1 ... (bằng chứng, điều kiện, mức
 Điều cần chú ý: ...
 Đề xuất thông điệp thử: [đưa sang ke-hoach-chien-dich hoặc viet-cau-mo-dau]
 ```
+
+## Lỗi hay gặp
+- Tự viết lời hứa mới cho cột của tổ chức: cột này lấy từ tài liệu, không tự đặt.
+- Chọn khoảng trống mà tổ chức không có bằng chứng thật: nói ra là hứa suông.
+- Bỏ quên "cách khách tự xoay xở": đó thường là đối thủ lớn nhất.
+
+## Kiểm trước khi giao
+- [ ] Mỗi nhận định có nguồn và ngày xem theo `dan-nguon-co-can-cu`.
+- [ ] Nguồn không xem được ghi rõ, không đoán thay.
+- [ ] Không câu nào chê hay hạ thấp đối thủ.
+
 Kết thúc bằng câu hỏi: **chọn khoảng trống nào để thử thông điệp?**
